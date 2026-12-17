@@ -1,0 +1,10 @@
+*.iml
+.gradle/
+.idea/
+local.properties
+**/build/
+.DS_Store
+*.apk
+*.aab
+model-cache/
+*.tar.bz2
